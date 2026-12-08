@@ -5,7 +5,7 @@ An independent re-implementation and test of the claims in
 
 The study asks a simple question: when a Donchian breakout system makes money, is that the **signal**, or just the **market's drift**? This repo rebuilds the 900-variant test from the page's published rules so the claims can be checked, not taken on trust.
 
-![Summary](assets/summary.png)
+![Summary](summary.png)
 
 ## Status: partial replication
 
